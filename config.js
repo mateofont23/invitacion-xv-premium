@@ -10,7 +10,7 @@ window.XV_CONFIG = {
 
   // Reservados para integrar audio bajo demanda, sin reproducción automática.
   invitationMusicUrl: "",
-  memoryExperienceMusicUrl: "",
+  memoryExperienceMusicUrl: "assets/music/recuerdos-nostalgia.mp3",
 
   maxCompanions: 7
 };
