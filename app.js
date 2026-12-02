@@ -207,10 +207,16 @@
     }
   };
 
+  const rsvpClosed = config.rsvpClosed === true;
+  if (rsvpClosed) {
+    form.hidden = true;
+    $("#rsvp-closed").hidden = false;
+  }
+
   invitationRetry.addEventListener("click", lookupInvitation);
   setCompanionOptions(maxCompanions);
   updateRSVPAvailability();
-  if (hasInviteCode) lookupInvitation();
+  if (hasInviteCode && !rsvpClosed) lookupInvitation();
 
   const buildPayload = () => {
     const formData = new FormData(form);
@@ -259,7 +265,7 @@
 
   form.addEventListener("submit", async (event) => {
     event.preventDefault();
-    if (isSubmitting) return;
+    if (rsvpClosed || isSubmitting) return;
     if (hasInviteCode && invitationState !== "valid") return;
 
     const payload = buildPayload();
