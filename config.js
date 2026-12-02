@@ -10,7 +10,7 @@ window.XV_CONFIG = {
 
   // Reservados para integrar audio bajo demanda, sin reproducción automática.
   invitationMusicUrl: "",
-  memoryExperienceMusicUrl: "",
+  memoryExperienceMusicUrl: "assets/music/recuerdos-nostalgia.mp3",
 
   // true = el RSVP queda cerrado en la web (no se muestra ni se envía el formulario).
   rsvpClosed: true,
